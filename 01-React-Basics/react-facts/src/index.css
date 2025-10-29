@@ -1,0 +1,94 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: "Inter", Arial, Helvetica, sans-serif;
+	background: #272b2c;
+	color: #e1e1e1;
+}
+
+.navbar {
+	height: 95px;
+	background: #1d2023;
+	display: flex;
+	padding: 10px 15px;
+	align-items: center;
+	box-shadow: rgba(0, 0, 0, 0.66) 0 1px 2px;
+}
+
+.react-logo {
+	width: 35px;
+}
+
+.navbar-title {
+	padding: 10px;
+	color: #89e8ff;
+	font-weight: bold;
+	font-size: 25px;
+}
+
+.main-content {
+	overflow: hidden;
+	position: relative;
+	max-width: 700px;
+	margin-left: 15px;
+}
+
+.main-title {
+	color: white;
+	margin: 45px 15px 25px;
+	font-size: 2.25rem;
+}
+
+.main-list {
+	margin: 15px;
+	max-width: 75vw;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.main-list li {
+	background: #393d3f;
+	border-radius: 10px;
+	margin: 5px;
+	padding: 0 15px 10px;
+	font-size: 1.2em;
+	user-select: none;
+}
+
+.main-list li:hover {
+	box-shadow:
+			inset 0 1px 2px rgba(255, 255, 255, 0.49),
+			0 1px 2px rgba(0, 0, 0, 0.98);
+	background: #4a4f52;
+	color: white;
+	cursor: pointer;
+}
+
+.main-list li:active {
+	box-shadow:
+			0 1px 2px rgba(0, 0, 0, 0.98);
+	translate: 0 2px;
+	background: #333638;
+}
+
+.main-list li::marker {
+	font-size: 1.9em;
+	color: #52dcfd;
+}
+
+.bg-react-logo {
+	position: absolute;
+	width: 340px;
+	height: auto;
+	top: 15%;
+	right: 0;
+	transform: translateX(50%);
+	z-index: -1;
+	filter:
+			grayscale(90%)
+			opacity(10%);
+}
